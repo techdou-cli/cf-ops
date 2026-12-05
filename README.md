@@ -1,5 +1,18 @@
 # cf-ops (Cloudflare cf CLI 操作指南)
 
+<!-- techdou-show:begin -->
+
+![Cloudflare cf CLI — 在终端里管好域名和云资源](.github/readme/techdou-show.webp)
+
+用 cf 命令查询和管理 Cloudflare 的域名解析与防火墙规则，并在发布 Workers 前核对部署命令和参数。
+
+**可以这样问**
+
+> 帮我查一下这个域名在 Cloudflare 上的解析记录，看看子域名指向哪里。
+
+<!-- techdou-show:end -->
+
+
 Cloudflare 官方新一代 CLI「cf」（wrangler 继任者）的使用技能：cf 镜像整个 Cloudflare API（3000+ 操作），覆盖 DNS 记录 / 域名 zone 管理、Workers 部署、WAF、Access、R2 / D1 / KV 与账号资源。凡用 `cf` 命令操作 Cloudflare 平台的任务先加载本技能。入口与完整规则见 [SKILL.md](SKILL.md)。
 
 注意与 `cloudflared`（隧道 daemon）无关——内网穿透任务用 cloudflared，不用 cf。
